@@ -42,3 +42,9 @@ Or step by step: `python data_download.py`, `python data_visualization.py`, `pyt
 ## Data
 
 IBM sample data set *Telco Customer Churn*, via [Kaggle](https://www.kaggle.com/datasets/blastchar/telco-customer-churn).
+
+## Author
+
+**Charles Igah** - Ph.D. candidate in computer vision and robotics (Universidad de Navarra), research engineer at
+CEIT and Lecturer at Pan-Atlantic University.
+[Portfolio](https://igahcharles.github.io) · [LinkedIn](https://www.linkedin.com/in/charles-igah-887a8ba9/) · [Google Scholar](https://scholar.google.com/citations?user=KdwtNi0AAAAJ&hl=en)
