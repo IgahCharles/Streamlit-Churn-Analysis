@@ -1,0 +1,7 @@
+data/
+models/
+model_reports/
+visualizations/
+__pycache__/
+*.pyc
+.venv/

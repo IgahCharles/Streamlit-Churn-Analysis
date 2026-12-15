@@ -10,8 +10,8 @@ def download_kaggle_dataset():
     data_dir = 'data'
     if not os.path.exists(data_dir):
         os.makedirs(data_dir)
-    os.environ['KAGGLE_USERNAME'] = 'YOUR_KAGGLE_USERNAME'  # Replace with your Kaggle username
-    os.environ['KAGGLE_KEY'] = 'YOUR_KAGGLE_KEY'  # Replace with your Kaggle API key
+    # Credentials come from ~/.kaggle/kaggle.json or the KAGGLE_USERNAME / KAGGLE_KEY environment variables;
+    # never write them into the code.
     subprocess.call([
         'kaggle', 'datasets', 'download', kaggle_dataset, '--unzip',
         '-p', data_dir
